@@ -1,0 +1,9 @@
+__init__.py
+.venv/
+__pycache__/
+.pytest_cache/
+data1.csv
+data2.csv
+math.csv
+physics.csv
+programming.csv
